@@ -1,1 +1,1 @@
-Welcome to the SortAlgoritmsTest wiki!
+Домашнее задание: «Алгоритмы сортировки»
